@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elizaveta Kriazhkova — Program Manager L&D | ICF Coach</title>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --black: #0d0d0d;
+    --dark: #1a1a1a;
+    --mid: #555;
+    --light: #888;
+    --rule: #d0d0d0;
+    --bg: #fafafa;
+    --page: #fff;
+  }
+
+  body {
+    background: var(--bg);
+    color: var(--dark);
+    font-family: 'Geist', system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 780px;
+    margin: 48px auto;
+    background: var(--page);
+    padding: 56px 64px;
+    border: 1px solid #e0e0e0;
+  }
+
+  /* HEADER */
+  header {
+    margin-bottom: 36px;
+  }
+
+  h1 {
+    font-family: 'Geist', system-ui, sans-serif;
+    font-size: 2.6rem;
+    font-weight: 600;
+    letter-spacing: -0.5px;
+    color: var(--black);
+    line-height: 1.1;
+    margin-bottom: 6px;
+  }
+
+  .tagline {
+    font-size: 0.95rem;
+    color: var(--mid);
+    margin-bottom: 14px;
+  }
+
+  .contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 0;
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.72rem;
+    color: var(--mid);
+    letter-spacing: 0.2px;
+  }
+
+  .contacts span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .contacts span + span::before {
+    content: '·';
+    color: var(--rule);
+    margin-right: 10px;
+  }
+
+  .contacts a {
+    color: var(--mid);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule);
+    transition: color 0.15s, border-color 0.15s;
+  }
+
+  .contacts a:hover {
+    color: var(--black);
+    border-color: var(--black);
+  }
+
+  /* SECTIONS */
+  section {
+    margin-bottom: 28px;
+  }
+
+  h2 {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.68rem;
+    font-weight: 500;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--black);
+    margin-bottom: 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--black);
+  }
+
+  /* SUMMARY */
+  .summary p {
+    font-size: 0.97rem;
+    color: var(--dark);
+    max-width: 660px;
+  }
+
+  /* SKILLS */
+  .skills-grid {
+    display: grid;
+    gap: 6px;
+  }
+
+  .skill-row {
+    display: grid;
+    grid-template-columns: 170px 1fr;
+    gap: 12px;
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .skill-label {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.7rem;
+    font-weight: 500;
+    color: var(--black);
+    padding-top: 2px;
+    letter-spacing: 0.3px;
+  }
+
+  .skill-value {
+    color: var(--mid);
+  }
+
+  /* EXPERIENCE */
+  .job {
+    margin-bottom: 20px;
+  }
+
+  .job-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 1px;
+  }
+
+  .job-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--black);
+    line-height: 1.3;
+  }
+
+  .job-date {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--light);
+    white-space: nowrap;
+    margin-left: 12px;
+  }
+
+  .job-company {
+    font-size: 0.88rem;
+    color: var(--mid);
+    
+    margin-bottom: 7px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  ul li {
+    font-size: 0.9rem;
+    color: var(--dark);
+    padding-left: 14px;
+    position: relative;
+    margin-bottom: 4px;
+    line-height: 1.55;
+  }
+
+  ul li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--light);
+    font-size: 0.8rem;
+    top: 1px;
+  }
+
+  /* EDUCATION */
+  .edu-item {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 8px;
+    margin-bottom: 6px;
+    align-items: baseline;
+  }
+
+  .edu-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--black);
+  }
+
+  .edu-sub {
+    font-size: 0.85rem;
+    color: var(--mid);
+    
+  }
+
+  .edu-date {
+    font-family: 'Geist Mono', monospace;
+    font-size: 0.68rem;
+    color: var(--light);
+    white-space: nowrap;
+  }
+
+  /* FOOTER */
+  .footer-line {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px 24px;
+    font-size: 0.85rem;
+    color: var(--mid);
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  .footer-line span b {
+    color: var(--black);
+    font-weight: 600;
+  }
+
+  /* PRINT */
+  @media print {
+    body { background: white; }
+    .page { margin: 0; border: none; padding: 32px 40px; box-shadow: none; }
+  }
+
+  @media (max-width: 600px) {
+    .page { padding: 28px 20px; margin: 0; border: none; }
+    h1 { font-size: 1.9rem; }
+    .skill-row { grid-template-columns: 1fr; gap: 2px; }
+    .job-header { flex-direction: column; }
+    .job-date { margin-left: 0; }
+    .edu-item { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>Elizaveta Kriazhkova</h1>
+    <p class="tagline">Program Manager L&D | ICF Coach</p>
+    <div class="contacts">
+      <span>Yerevan (remote / relocation ready)</span>
+      <span><a href="mailto:eljobemail@gmail.com">eljobemail@gmail.com</a></span>
+      <span>+374 98 030 153</span>
+      <span><a href="https://linkedin.com/in/elizaveta-kriazhkova" target="_blank">linkedin.com/in/elizaveta-kriazhkova</a></span>
+      <span><a href="https://t.me/elis_kry" target="_blank">t.me/elis_kry</a></span>
+    </div>
+  </header>
+
+  <section class="summary">
+    <h2>Summary</h2>
+    <p>L&D Program Manager and ICF-certified coach with 10+ years in web development and 5+ years designing and delivering learning programs for technical teams. Built courses from scratch with 4.9/5 ratings, led engineering teams, and launched corporate training programs with 89–90% participant satisfaction. Combines instructional design expertise with a strong tech background and AI-powered workflows. Experienced with bilingual (Russian/English) audiences.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-row">
+        <div class="skill-label">L&D & EdTech</div>
+        <div class="skill-value">Instructional design · Course development (video, interactive, group) · LMS management (Confluence, LTI-based platforms, TG Channels) · Onboarding program design · Satisfaction metrics & feedback loops · A/B testing</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">Leadership & Coaching</div>
+        <div class="skill-value">Team leadership · 1:1s & IDPs · Stakeholder communication · Change management · ICF coaching methods (Descartes Square, Eisenhower Matrix, Employee Development Levels Model)</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">Tools</div>
+        <div class="skill-value">Confluence · Jira · Miro · Canva · Google Meet · Zoom · Excel · Filmora · Udemy · YouTube · TG Channels</div>
+      </div>
+      <div class="skill-row">
+        <div class="skill-label">Tech & AI</div>
+        <div class="skill-value">Claude / Claude Code · Whisper · WebStorm · HTML/CSS/JS · React · Git/GitHub</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Program Manager — L&D</div>
+        <div class="job-date">2025 – present</div>
+      </div>
+      <div class="job-company">GlassesUSA</div>
+      <ul>
+        <li>Designed and launched a group <strong>stakeholder communication program</strong> for 15 engineering team leads grounded in coaching methodology; <strong>89% of participants</strong> reported applying skills directly at work.</li>
+        <li>Built a <strong>team management training</strong> for 10 engineering leads using trust-building, feedback, and learning culture frameworks; <strong>90% satisfaction</strong> — 9 out of 10 rated 4–5 out of 5.</li>
+        <li>Developed a <strong>Confluence-based L&D knowledge base</strong> for lead onboarding: case library, onboarding plans, 1:1 guides, and development resources.</li>
+        <li>Delivered all programs in bilingual (Russian/English) format via Google Meet + Miro/Confluence.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Engineering Team Lead — Frontend</div>
+        <div class="job-date">2024 – 2025</div>
+      </div>
+      <div class="job-company">GlassesUSA</div>
+      <ul>
+        <li>Led frontend interface development for an e-commerce optical retail platform.</li>
+        <li>Drove team growth through 1:1s, IDPs, knowledge sharing, and internal mentoring.</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">IT & Soft Skills Coach</div>
+        <div class="job-date">2024 – present</div>
+      </div>
+      <div class="job-company">Independent</div>
+      <ul>
+        <li>Individual coaching sessions for IT professionals on leadership, management, change management, and communication.</li>
+        <li>ICF-accredited methodology — ICA ICF Level 1 & Level 2 certified (<a href="https://coacha.ru" target="_blank">coacha.ru</a>).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Course Developer & Mentor</div>
+        <div class="job-date">2020 – 2023</div>
+      </div>
+      <div class="job-company">Independent / MKIT</div>
+      <ul>
+        <li>Mentored JS frontend students (HTML Academy) via LTI-based internal platform: individual feedback, custom assignments — <strong>100% positive learner feedback</strong>.</li>
+        <li>Co-developed a <strong>video-based frontend course</strong> with <a href="https://mkit.online" target="_blank">MKIT</a>: screencasts, design-to-code assignments, presentation theory modules.</li>
+        <li>Created a <strong>Git & GitHub course</strong> on Udemy — rated <strong>4.9/5</strong>, <strong>111 graduates</strong>.</li>
+        <li>Developed a <strong>React intensive</strong> (93 students) and a beginner JS intensive.</li>
+        <li>Delivered individual consultations on technical skills and developer career paths.</li>
+        <li>Produced supporting content: Canva guides, YouTube tutorials, video editing (Filmora).</li>
+      </ul>
+    </div>
+
+    <div class="job">
+      <div class="job-header">
+        <div class="job-title">Frontend Developer</div>
+        <div class="job-date">2013 – 2023</div>
+      </div>
+      <div class="job-company">Various companies</div>
+      <ul>
+        <li>10 years building web interfaces across industries, from web studios to international companies.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education & Certifications</h2>
+    <div class="edu-item">
+      <div>
+        <div class="edu-title">ICA ICF Level 2 — Coaching program</div>
+        <div class="edu-sub">International Coaching Academy · <a href="https://coacha.ru" target="_blank">coacha.ru</a></div>
+      </div>
+      <div class="edu-date">2025 – 2026</div>
+    </div>
+    <div class="edu-item">
+      <div>
+        <div class="edu-title">ICA ICF Level 1 — Coaching program</div>
+        <div class="edu-sub">International Coaching Academy · <a href="https://coacha.ru" target="_blank">coacha.ru</a></div>
+      </div>
+      <div class="edu-date">2024 – 2025</div>
+    </div>
+    <div class="edu-item">
+      <div>
+        <div class="edu-title">Specialist degree — Mathematics & Computer Science</div>
+        <div class="edu-sub">Bryansk State Technical University (BSTU)</div>
+      </div>
+      <div class="edu-date">2008 – 2013</div>
+    </div>
+  </section>
+
+  <div class="footer-line">
+    <span><b>Languages:</b> Russian (native) · English (B2)</span>
+    <span><b>Public speaking:</b> Online & offline, up to 100 people</span>
+    <span><b>AI workflow:</b> Claude, Claude Code, Whisper</span>
+  </div>
+
+</div>
+</body>
+</html>
